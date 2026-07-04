@@ -1,15 +1,139 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Freelance full-stack projects, building scalable web apps using MERN & Next.js, and crafting real-world platforms like CampusConnect<br><br>👯 I’m looking to collaborate on<br>Modern web applications using MERN Stack, Next.js, and real-time systems (chat apps, SaaS, dashboards)<br><br>🤝 I’m open to<br>Freelance opportunities, startup collaborations, and impactful product-based projects<br><br>🌱 I’m currently learning<br>System Design, Advanced Backend (Node.js), Performance Optimization, and scalable architecture<br><br>💬 Ask me about<br>MERN Stack, Next.js, REST APIs, MongoDB, Authentication (JWT/OTP), and DSA<br><br>⚡ Fun fact<br>I turn ideas into production-ready apps — from frontend UI to backend logic 🚀
+<h1 align="center">Hi there, I'm Ayush Lohiya 👋</h1>
 
+<p align="center">
+  <a href="https://ayush-portfolio-i5kj.onrender.com/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Freelancer+%7C+Open+to+Work;Seeking+SDE+Internship+Opportunities;4th+Year+CSE+Student+%40+GLA+University" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushlohiya) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/AyushLohiy410) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayushlohiya722@gmail.com) 
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Freelancing-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-SDE%20Internship-2E9EF7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/B.Tech%20CSE-4th%20Year-orange?style=for-the-badge" />
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=9140ayush&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=9140ayush&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=9140ayush&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayushlohiya/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/9140ayush"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/ayush_lohiya_/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="https://ayush-portfolio-i5kj.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox&logoColor=white" /></a>
+  <a href="mailto:ayushlohiya722@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
+---
 
+## 👋 About Me
+
+- 🎓 4th-year **B.Tech CSE** student at **GLA University, Mathura** (2023 – 2027) · CGPA: **8.01/10**
+- 💻 Full-stack developer currently **freelancing** and shipping real client projects with the MERN stack & Next.js
+- 🟢 **Open to work** — actively looking for an **SDE Internship** (freelance/remote-friendly) to contribute to bigger, high-impact projects
+- 🌱 Currently leveling up my **backend skills with Java, Spring & Spring Boot**, using **Maven** for build management
+- 🧩 300+ coding problems solved · 🏆 Google Arcade Champion (Legend Tier)
+- 📍 Based in Mathura, India · 📫 Reach me at **ayushlohiya722@gmail.com**
+
+---
+
+## 💼 Freelance Experience
+
+**Full Stack Web Developer** — [First Bridge School of Business](https://www.firstbridge.ac/) &nbsp;|&nbsp; *Nov 2025 – Present*
+- Built 6+ responsive Next.js pages (SSR + code splitting), cutting page load time by ~30%
+- Implemented Supabase Auth with role-based access control and a full admin panel, cutting manual admin work by ~40%
+
+**Frontend Developer** — [Cosmoversity](https://cosmoversity.vercel.app/) (UK-based) &nbsp;|&nbsp; *Aug 2025 – Nov 2025*
+- Built 10+ responsive pages and a reusable 20+ component library, reducing redundant code by ~35%
+- Improved Lighthouse score from 68 → 91 via lazy loading, image optimization & bundle splitting
+
+---
+
+## 🛠️ Projects
+
+### 📊 StockLens
+> *Details not found in your resume — send me the tech stack, description, and live link and I'll fill this card in properly.*
+
+### 📝 AI-Powered Resume
+> *Details not found in your resume — send me the tech stack, description, and live link and I'll fill this card in properly.*
+
+### 🛒 GreenCart — E-commerce Grocery Platform
+`MERN` `Stripe API` `Tailwind CSS`
+- Full-stack grocery e-commerce app with cart management, order tracking & Stripe payments — 100+ test transactions handled
+- Designed REST APIs for products/orders/JWT auth; added Redux state management, cutting re-renders by ~25%
+- 🔗 **Live:** [greencart-six-pi.vercel.app](https://greencart-six-pi.vercel.app/)
+
+### 🔧 ReGadget — Device Repair & Service Platform
+`MERN` `Firebase` `Gemini AI Chatbot`
+- Device repair booking platform with Firebase Auth, dynamic service listings & a Gemini AI chatbot — cut support queries by ~50%
+- Scalable backend for service requests & admin workflows with real-time status tracking
+- 🚧 **Status:** In development
+
+### ✈️ Wanderlust — Travel Listing & Booking Platform
+`MongoDB` `Express` `React` `Node.js`
+- Full-stack travel platform to explore, post & review destinations with Cloudinary uploads & Mapbox integration
+- Full CRUD REST APIs for listings, reviews & bookings with JWT-based auth and session management
+- 🔗 **Live:** [delta-project-3mru.onrender.com](https://delta-project-3mru.onrender.com/)
+
+<p align="center">🔎 More on my <a href="https://github.com/9140ayush?tab=repositories">GitHub Repositories</a></p>
+
+---
+
+## 📊 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/ayush_lohiya_/">
+    <img src="https://leetcard.jacoblin.cool/ayush_lohiya_?theme=dark&font=Baloo%202&ext=heatmap" alt="Ayush's LeetCode stats" />
+  </a>
+</p>
+
+## 🏆 Achievements
+- 🧩 300+ problems solved (250+ DSA | 50+ SQL)
+- 🏅 **Google Arcade** — Champion, Legend Tier (completed all challenge tracks)
+- 🚀 **Deviathon Hackathon** — Round 2 Qualifier out of 500+ participants
+
+---
+
+## 🧰 Skills & Tools
+
+**Languages**
+<br>
+<img src="https://skillicons.dev/icons?i=java,py,js,ts" />
+<br><sub>also: SQL</sub>
+
+**Frontend**
+<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+<br><sub>also: EJS</sub>
+
+**Backend**
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express,java" />
+<br><sub>also: REST APIs, JWT</sub>
+
+**Databases**
+<br>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
+
+**Cloud & DevOps**
+<br>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,jenkins" />
+
+**Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=git,postman,firebase,vscode,idea" />
+<br><sub>also: Cloudinary</sub>
+
+**🌱 Currently Learning**
+<br>
+<img src="https://skillicons.dev/icons?i=spring,maven,hibernate" />
+<br><sub>Going deeper into Java backend development with Spring, Spring Boot & Hibernate, using Maven for builds</sub>
+
+---
+
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayushlohiya/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:ayushlohiya722@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://ayush-portfolio-i5kj.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox&logoColor=white" /></a>
+  <a href="https://github.com/9140ayush"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
+<p align="center"><i>Open to SDE Internship opportunities — freelance or remote. Let's build something great together! 🚀</i></p>
