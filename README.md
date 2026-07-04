@@ -47,12 +47,6 @@
 
 ## 🛠️ Projects
 
-### 📊 StockLens
-> *Details not found in your resume — send me the tech stack, description, and live link and I'll fill this card in properly.*
-
-### 📝 AI-Powered Resume
-> *Details not found in your resume — send me the tech stack, description, and live link and I'll fill this card in properly.*
-
 ### 🛒 GreenCart — E-commerce Grocery Platform
 `MERN` `Stripe API` `Tailwind CSS`
 - Full-stack grocery e-commerce app with cart management, order tracking & Stripe payments — 100+ test transactions handled
